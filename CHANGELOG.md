@@ -3,7 +3,7 @@
 mumulib ships as one version on npm (the TypeScript library) and PyPI (the
 Python package). Breaking changes come first under each release.
 
-## 2.0.0 — unreleased
+## 2.0.0 — 2026-12-04
 
 ### Breaking
 
